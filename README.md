@@ -24,3 +24,18 @@ java-collections-practice/
         │   └── EmployeeSortingDemo.java
         └── ex06_grouping/
             └── EmployeeGroupingDemo.java
+```
+
+## Compile
+
+Compile all source files from the project root:
+
+```bash
+javac -d out $(find src -name "*.java")
+```
+
+## Run an Exercise
+
+```bash
+java -cp out com.collections.practice.ex01_sets.DuplicateEmailRemover
+```
